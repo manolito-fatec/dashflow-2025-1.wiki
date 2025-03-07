@@ -42,7 +42,7 @@ Exemplo:
 
 Seguindo o modelo 'Conventional Commits':
 
-Commit Type | Title
+Tag Commit | Titulo
 -- | --
 feat | Features
 fix | Bug Fixes
@@ -67,7 +67,7 @@ Exemplo:
 
 Segue abaixo as tags e seus respectivos tipos de commit:
 
-Commit Type | Title
+Tag Commit | Titulo
 -- | --
 feat | Features
 fix | Bug Fixes
