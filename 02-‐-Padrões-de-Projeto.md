@@ -8,7 +8,7 @@ Nesta seção serão abordadas as regras de desenvolvimento de projeto da equipe
 - <a href="#createpr">Padrão para Criação de PR (Pull Request) </a>
 - <a href="#reviewpr">Regras de review de PR (Pull Request) </a>
 - <a href="#task">Regras de Criação de Task </a>
-
+- <a href="#userstory">Regras de Criação de User Story </a>
 
 
 ## 2.2 - Padrão para Criação de Branches <a id="branchs"></a>
@@ -133,4 +133,16 @@ Estimativa de Tempo: Tempo estimado para conclusão da task.
 Prioridade: Nível de prioridade da task (ex.: alta, média, baixa).
 Responsável: Nome da pessoa ou equipe responsável pela task.
 Status: Estado atual da task (ex.: não iniciada, em andamento, concluída).
+```
+
+## 2.8 - Regras de Criação de User Story <a id="userstory"></a>
+Para garantir um desenvolvimento mais ágil e eficiente, criamos um modelo padronizado de User Stories. O objetivo é fornecer um exemplo claro e explicar a razão por trás dessa estrutura.
+
+A definição padronizada das User Stories facilita a comunicação entre os membros da equipe, garantindo que todos compreendam as necessidades do usuário e os critérios necessários para a entrega. 
+```
+Título  
+Descrição: Deve seguir a estrutura "Eu, como [tipo de usuário], desejo [ação] para [objetivo/valor de negócio]", garantindo clareza na necessidade do usuário.  
+
+Definition of Ready (DoR): Lista dos critérios que devem estar prontos antes de iniciar o desenvolvimento, como estrutura de banco de dados, ambientes configurados, e dependências resolvidas.  
+Definition of Done (DoD): Condições que devem ser atendidas para que a User Story seja considerada concluída, incluindo implementação, testes, e validação do usuário.  
 ```
