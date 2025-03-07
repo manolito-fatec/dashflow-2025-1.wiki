@@ -54,7 +54,7 @@ test | Tests
 build | Builds
 ci | Continuous Integrations
 
-## 2.3 Padrões para Criação de Commits <a id="commits"></a>
+## 2.3 - Padrões para Criação de Commits <a id="commits"></a>
 Para melhor organização do time, foi criado um padrão que deve ser seguido na criação de commits. Esse padrão tem como objetivo facilitar o entendimento das alterações feitas nos trechos de código, promovendo agilidade na rastreabilidade de possíveis erros durante o desenvolvimento do projeto.
 
 O padrão segue o seguinte modelo:
@@ -81,7 +81,7 @@ ci | Continuous Integrations
 chore | Chores
 revert | Reverts
 
-## 2.4 Padronização de Documentação de Endpoints <a id="endpoint"></a>
+## 2.4 - Padronização de Documentação de Endpoints <a id="endpoint"></a>
 Quando estamos criando APIs com SpringBoot, é muito importante ter uma boa documentação, e o Swagger/OpenAPI nos ajuda com isso. Ele garante que as funcionalidades (ou endpoints) da nossa API sejam bem explicadas e fáceis de usar. Com essas anotações, podemos adicionar informações como um resumo do que o endpoint faz, uma descrição, detalhes dos parâmetros, possíveis códigos de resposta e exemplos.
 
 Aqui está um exemplo de como documentar um endpoint usando @Operation e @ApiResponses:
@@ -108,17 +108,17 @@ Aqui está um exemplo de como documentar um endpoint usando @Operation e @ApiRes
 })
 ```
 
-## 2.5 Padrões para Criação de PR (Pull Request) <a id="createpr"></a>
+## 2.5 - Padrões para Criação de PR (Pull Request) <a id="createpr"></a>
 O pull request deve ser aberto somente após a validação de todos os requisitos do card, ou seja, quando a tarefa estiver completamente finalizada.
 > [!TIP]
 > Embora o padrão de nomenclatura para pull requests não esteja rigidamente definido, recomendamos utilizar o nome da própria branch.
 
-## 2.6 Regras de review de PR (Pull Request) <a id="reviewpr"></a>
+## 2.6 - Regras de review de PR (Pull Request) <a id="reviewpr"></a>
 O processo de revisão é essencial para garantir a qualidade e a consistência do código. Cada pull request deve ser revisado por um membro da equipe, assegurando que as alterações seguem as regras e padrões definidos, além de avaliar o impacto das modificações no projeto.  
 > [!TIP]
 > Sempre que possível, a revisão deve ser realizada por um desenvolvedor que não esteve envolvido na implementação inicial. Isso ajuda a evitar vieses e proporciona uma visão externa, contribuindo para um código mais robusto e bem estruturado.
 
-## 2.7 Regras de Criação de Task <a id="task"></a>
+## 2.7 - Regras de Criação de Task <a id="task"></a>
 Para deixar o desenvolvimento mais ágil e eficiente, criamos um "modelo de tarefas". O objetivo é servir como um exemplo e explicar por que escolhemos esse modelo. Primeiramente, é importante esclarecer que a equipe decidiu gerenciar as tarefas na plataforma Taiga.
 
 ```
