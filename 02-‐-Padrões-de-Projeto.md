@@ -16,11 +16,11 @@ Para uma melhor rastreabilidade e análise das tasks realizadas, foi definido um
 
 ### 2.2.1 Git Flow  
 
-O Git Flow é um modelo de fluxo de trabalho amplamente adotado por equipes de desenvolvimento de software, pois ajuda a organizar o versionamento de código de maneira eficiente. Esse modelo é especialmente recomendado para projetos que seguem versionamento semântico (semantic versioning) ou que precisam manter suporte a múltiplas versões do software.  
+O Git Flow é um jeito popular de organizar o trabalho em equipes que criam software. Ele ajuda a controlar as diferentes versões do código de forma eficiente. Esse modelo é ótimo para projetos que precisam seguir um padrão de versionamento ou que precisam manter várias versões do software ao mesmo tempo.
 
-Conforme destacado pelo criador do Git Flow, Vincent Driessen, esse modelo não é a melhor escolha para projetos que exigem entrega contínua. Isso ocorre porque ele gera branches de longa duração, o que pode dificultar a implementação de um fluxo de entrega contínua.  
+No entanto, como o próprio criador do Git Flow aponta, esse modelo pode não ser o melhor para projetos que precisam de entregas constantes. Isso acontece porque ele cria ramificações que duram muito tempo, o que pode complicar o processo de entrega contínua.
 
-A equipe optou pelo Git Flow devido ao grande número de colaboradores realizando commits no repositório e à necessidade de seguir um ciclo de entregas programado.
+A equipe decidiu usar o Git Flow porque tem muitos colaboradores fazendo alterações no código e precisa seguir um cronograma de entregas.
 
 ![](https://user-images.githubusercontent.com/40987398/187112231-30c0f1f1-8153-44f7-82b3-df6ff475e525.svg)
 
