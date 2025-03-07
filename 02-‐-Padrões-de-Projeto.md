@@ -11,7 +11,7 @@ Nesta seção serão abordadas as regras de desenvolvimento de projeto da equipe
 
 
 
-## 2.2 - Padrões para Criação de Branches <a id="branchs"></a>
+## 2.2 - Padrão para Criação de Branches <a id="branchs"></a>
 Para uma melhor rastreabilidade e análise das tasks realizadas, foi definido um padrão ao criar novas branches, as mesmas levam o tipo, o título, e o id da task que está no scrum board.
 
 ### 2.2.1 Git Flow  
@@ -54,7 +54,7 @@ test | Tests
 build | Builds
 ci | Continuous Integrations
 
-## 2.3 - Padrões para Criação de Commits <a id="commits"></a>
+## 2.3 - Padrão para Criação de Commits <a id="commits"></a>
 Para melhor organização do time, foi criado um padrão que deve ser seguido na criação de commits. Esse padrão tem como objetivo facilitar o entendimento das alterações feitas nos trechos de código, promovendo agilidade na rastreabilidade de possíveis erros durante o desenvolvimento do projeto.
 
 O padrão segue o seguinte modelo:
@@ -81,7 +81,7 @@ ci | Continuous Integrations
 chore | Chores
 revert | Reverts
 
-## 2.4 - Padronização de Documentação de Endpoints <a id="endpoint"></a>
+## 2.4 - Padrão de Documentação de Endpoints <a id="endpoint"></a>
 Quando estamos criando APIs com SpringBoot, é muito importante ter uma boa documentação, e o Swagger/OpenAPI nos ajuda com isso. Ele garante que as funcionalidades (ou endpoints) da nossa API sejam bem explicadas e fáceis de usar. Com essas anotações, podemos adicionar informações como um resumo do que o endpoint faz, uma descrição, detalhes dos parâmetros, possíveis códigos de resposta e exemplos.
 
 Aqui está um exemplo de como documentar um endpoint usando @Operation e @ApiResponses:
@@ -108,7 +108,7 @@ Aqui está um exemplo de como documentar um endpoint usando @Operation e @ApiRes
 })
 ```
 
-## 2.5 - Padrões para Criação de PR (Pull Request) <a id="createpr"></a>
+## 2.5 - Padrão para Criação de PR (Pull Request) <a id="createpr"></a>
 O pull request deve ser aberto somente após a validação de todos os requisitos do card, ou seja, quando a tarefa estiver completamente finalizada.
 > [!TIP]
 > Embora o padrão de nomenclatura para pull requests não esteja rigidamente definido, recomendamos utilizar o nome da própria branch.
