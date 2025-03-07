@@ -18,6 +18,5 @@ Para conseguir fazer mudanças e usar o projeto sem complicações, você vai pr
 | **Design e Usabilidade** | <a href="https://www.figma.com/" target="_blank"><img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"></a> | Ferramenta de prototipação e design | [Documentação](https://help.figma.com/hc/en-us) |  
 | **Testes e Qualidade** | <a href="https://jestjs.io/" target="_blank"><img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white" alt="Jest"></a> | Testes unitários para frontend | [Documentação](https://jestjs.io/docs/getting-started) |  
 | **Banco de Dados** | <a href="https://www.postgresql.org/" target="_blank"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"></a> | Banco de dados relacional | [Documentação](https://www.postgresql.org/docs/) |  
-
-### 3.5 Boas Práticas  
-[Dicas de boas práticas relacionadas às tecnologias]  
+| **Gerenciamento de Pacotes** |	<a href="https://yarnpkg.com/" target="_blank"><img src="https://img.shields.io/badge/Yarn-2C8EBB?style=for-the-badge&logo=yarn&logoColor=white" alt="Yarn"></a> |	Gerenciador de pacotes para JavaScript |	[Documentação](https://yarnpkg.com/getting-started) |
+| ↓ | <a href="https://www.npmjs.com/" target="_blank"><img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm"></a> | Gerenciador de pacotes para Node.js | [Documentação](https://docs.npmjs.com/)
