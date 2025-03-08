@@ -83,12 +83,12 @@ revert | Reverts
 
 ### 2.3.1 Instalação do gitmoji-cli
 
-### Instale o Node.js e npm (se ainda não tiver):
+### 2.3.1.1 Instale o Node.js e npm (se ainda não tiver):
 O `gitmoji-cli` é uma ferramenta baseada em Node.js, então você precisa do Node.js e do npm instalados.
 
 - Baixe e instale o Node.js a partir do site oficial: [https://nodejs.org/](https://nodejs.org/).
 
-### Instale o gitmoji-cli globalmente:
+### 2.3.1.2 Instale o gitmoji-cli globalmente:
 Abra o terminal e execute o seguinte comando:
 
 ```bash
@@ -99,18 +99,18 @@ Isso instalará o `gitmoji-cli` globalmente no seu sistema, permitindo que você
 
 ---
 
-## Configuração e Uso do gitmoji-cli
+## 2.3.2 Configuração e Uso do gitmoji-cli
 
 Para configurar o `gitmoji-cli` de acordo, siga os passos abaixo:
 
-1. **Execute o comando de configuração global**:
+2.3.2.1  **Execute o comando de configuração global**:
    Abra o terminal e execute o seguinte comando para iniciar a configuração:
 
    ```bash
    gitmoji -g
    ```
 
-2. **Habilitar "git add ." automático**:
+2.3.2.2 **Habilitar "git add ." automático**:
    O `gitmoji-cli` perguntará se você deseja habilitar o `git add .` automático. Escolha a opção que melhor se adapta ao seu fluxo de trabalho.
 
    ```plaintext
@@ -119,7 +119,7 @@ Para configurar o `gitmoji-cli` de acordo, siga os passos abaixo:
 
    - **Recomendação**: Escolha `N` (Não) para manter o controle manual sobre quais arquivos são adicionados ao staging area.
 
-3. **Selecione como os emojis devem ser usados nos commits**:
+2.3.2.3 **Selecione como os emojis devem ser usados nos commits**:
    Você será questionado sobre como os emojis devem ser exibidos nos commits. Use as setas do teclado para selecionar a opção desejada.
 
    ```plaintext
@@ -130,7 +130,7 @@ Para configurar o `gitmoji-cli` de acordo, siga os passos abaixo:
 
    - **Recomendação**: Escolha a opção com emojis visuais (`😄`) para melhorar a legibilidade.
 
-4. **Habilitar prompt de escopo**:
+2.3.2.4 **Habilitar prompt de escopo**:
    O `gitmoji-cli` perguntará se você deseja habilitar o prompt de escopo. Isso permite adicionar um escopo ao commit (por exemplo, `feat(login):`).
 
    ```plaintext
@@ -139,7 +139,7 @@ Para configurar o `gitmoji-cli` de acordo, siga os passos abaixo:
 
    - **Recomendação**: Escolha `Y` (Sim) para adicionar contexto ao commit.
 
-5. **Habilitar prompt de mensagem**:
+2.3.2.5 **Habilitar prompt de mensagem**:
    Você será questionado se deseja habilitar o prompt de mensagem, que permite adicionar uma descrição detalhada ao commit.
 
    ```plaintext
@@ -148,7 +148,7 @@ Para configurar o `gitmoji-cli` de acordo, siga os passos abaixo:
 
    - **Recomendação**: Escolha `Y` (Sim) para garantir que todos os commits tenham uma descrição clara.
 
-6. **Capitalizar o título do commit**:
+2.3.2.6 **Capitalizar o título do commit**:
    Por fim, o `gitmoji-cli` perguntará se você deseja capitalizar o título do commit (ou seja, a primeira letra em maiúscula).
 
    ```plaintext
@@ -159,7 +159,7 @@ Para configurar o `gitmoji-cli` de acordo, siga os passos abaixo:
 
 ---
 
-### Exemplo de Configuração Completa
+### 2.3.3 Exemplo de Configuração Completa
 
 Aqui está um exemplo de como a configuração pode ser realizada:
 
@@ -181,7 +181,7 @@ O `gitmoji-cli` guiará você por um prompt interativo de configuração:
 3. Adicione uma descrição clara e concisa.
 
 
-### Criando um commit com gitmoji-cli:
+### 2.3.4 Criando um commit com gitmoji-cli:
 Para criar um commit, use o comando:
 
 ```bash
