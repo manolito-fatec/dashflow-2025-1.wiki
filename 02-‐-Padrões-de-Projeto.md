@@ -63,7 +63,7 @@ O padrão segue o seguinte modelo:
 
 Exemplo:
 
-`✨ feat: add JWT support for user login`
+`✨ (feat): add JWT support for user login`
 
 Segue abaixo as tags e seus respectivos tipos de commit:
 
