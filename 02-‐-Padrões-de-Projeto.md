@@ -42,7 +42,7 @@ Exemplo:
 
 Seguindo o modelo 'Conventional Commits':
 
-Tag Commit | Titulo
+Tag Branch | Titulo
 -- | --
 feat | Features
 fix | Bug Fixes
@@ -80,6 +80,7 @@ build | Builds
 ci | Continuous Integrations
 chore | Chores
 revert | Reverts
+merge | Merge
 
 ### 2.3.1 Instalação do gitmoji-cli
 
