@@ -1,10 +1,10 @@
-## 4.1 Como e Quais Testes Serão Implementados no Projeto DashFlow
-O projeto Dashflow vai usar dois tipos de testes: os testes unitários e os testes de integração. Este documento explica como vamos criar e realizar esses testes. Ele inclui informações sobre quem vai fazer cada parte, quando os testes devem ser feitos, quais ferramentas serão necessárias, como será o processo e as orientações para lidar com problemas, além de quem será responsável por resolver as falhas.
+## 4.1 Como e Quais Testes Serão Implementados
+O projeto irá usar dois tipos de testes: os testes unitários e os testes de integração. Este documento explica como vamos criar e realizar esses testes. Ele inclui informações sobre quem vai fazer cada parte, quando os testes devem ser feitos, quais ferramentas serão necessárias, como será o processo e as orientações para lidar com problemas.
 
 ## Padronização para Realizar Testes
 
 ## 4.3 Introdução
-Este documento define as regras e orientações para os testes do projeto Dashflow, incluindo testes individuais e testes que combinam várias partes do sistema.
+Este documento define as regras e orientações para os testes, incluindo testes individuais e testes que combinam várias partes do sistema.
 
 ## 4.4 Padrões para Criação de Testes
 ### 4.4.1. Responsabilidade pela Criação
