@@ -1,5 +1,7 @@
 ## 2.1 - Padrões de Projeto
-Nesta seção serão abordadas as regras de desenvolvimento de projeto da equipe. Onde será explicado como a equipe se organizou para desenvolver o produto. Essa seção contará com os seguintes tópicos:
+
+> [!NOTE]
+> Nesta seção serão abordadas as regras de desenvolvimento de projeto da equipe. Onde será explicado como a equipe se organizou para desenvolver o produto. Essa seção contará com os seguintes tópicos:
 
 
 - <a href="#branchs">Padrão para Criação de Branches </a>
