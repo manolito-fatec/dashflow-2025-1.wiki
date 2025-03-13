@@ -1,5 +1,7 @@
 ## 4.1 Introdução
-Este documento define as regras e orientações para os testes, incluindo testes individuais e testes que combinam várias partes do sistema.
+
+> [!NOTE]
+> Este documento define as regras e orientações para os testes, incluindo testes individuais e testes que combinam várias partes do sistema.
 
 - <a href="#testes1">Como e Quais Testes Serão Implementados </a>
 - <a href="#testes2">Padrões para Criação de Testes </a>
