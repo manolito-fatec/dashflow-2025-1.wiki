@@ -58,22 +58,6 @@ Adotamos o formato Conventional Commits, utilizando o padrão GITMOJI para categ
 | security      | 🔒      | 🔒 (security): patch SQL injection |  
 | breaking      | 💥      | 💥 (feat!): remove deprecated API |  
 
-**Descrição dos Tipos:**  
-- ✨ **feat**: Nova funcionalidade (ex: botão, API, fluxo).  
-- 🐛 **fix**: Correção de bug (erro, crash, comportamento inesperado).  
-- 📝 **docs**: Mudança na documentação (README, comentários, guias).  
-- 🎨 **style**: Formatação visual (espaços, concatenação, quebra de linhas) – sem alterar lógica.  
-- ♻️ **refactor**: Reorganizar código (melhorar estrutura sem mudar funcionalidade).  
-- ⚡ **perf**: Otimização (tornar algo mais rápido/eficiente).  
-- ✅ **test**: Testes (novos testes ou ajustes nos existentes).  
-- 🔧 **chore**: Tarefas técnicas (dependências, scripts, limpeza de código morto).  
-- 📦 **build**: Build/Deploy (webpack, npm, docker).  
-- 💚 **ci**: Integração Contínua (GitHub Actions).  
-- 🔀 **merge**: Merge de branches (juntar códigos de fontes diferentes).  
-- ⏪ **revert**: Desfazer commit (voltar a um estado anterior).  
-- 🔒 **security**: Correção de vulnerabilidade (XSS, SQL injection).  
-- 💥 **breaking**: Mudança que quebra compatibilidade (exigir ação do usuário).  
-
 ## 3.1 Instalação do gitmoji-cli  
 
 ### 3.1.1 Instale o Node.js e npm (caso ainda não tenha)  
