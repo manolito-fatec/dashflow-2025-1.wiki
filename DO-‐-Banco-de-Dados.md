@@ -240,3 +240,39 @@ git push origin main
 O versionamento com Flyway garante que todas as alterações no banco de dados sejam rastreáveis, reversíveis (em casos controlados) e consistentes entre ambientes. Combinado ao PostgreSQL, essa prática traz segurança e organização ao ciclo de vida do banco de dados `dw_tasks`.
 
 Para dúvidas ou problemas, consulte a [documentação oficial do Flyway](https://documentation.red-gate.com/fd) ou entre em contato com o time responsável pela modelagem de dados do projeto.
+
+---
+
+## 5. Versões do projeto
+
+### Sprint 1
+
+- Versão v1.0.0 (30/03/2025)
+  - [Back-end](https://github.com/manolito-fatec/web-client-2025-1/archive/refs/tags/v2.0.0.tar.gz)
+  - [Front-end](https://github.com/manolito-fatec/dashflow-2025-1/archive/refs/tags/v2.0.0.zip)
+<!--  - [Banco de Dados]()  
+  - [Diagrama]() -->
+
+### Sprint 2
+
+- Versão v2.0.0 (27/04/2025)
+  - [Back-end](https://github.com/manolito-fatec/dashflow-2025-1/archive/refs/tags/v1.0.0.tar.gz)
+  - [Front-end](https://github.com/manolito-fatec/dashflow-2025-1/archive/refs/tags/v1.0.0.zip)
+<!--  
+  - [Banco de Dados]()  
+  - [Diagrama]() 
+-->
+
+### Sprint 3
+<!--
+- Versão v3.0.0 ()
+  - [Back-end]()
+  - [Front-end]()
+  - [Banco de Dados]()  
+  - [Diagrama]()
+
+- Versão v3.1.0 ()
+  - [Back-end]()
+  - [Front-end]()
+  - [Banco de Dados]()  
+  - [Diagrama]() -->
