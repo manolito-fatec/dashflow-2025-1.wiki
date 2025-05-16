@@ -95,10 +95,6 @@ CREATE TABLE usuarios (
   * Data e hora da aplicação
 * Isso permite rastrear o que foi alterado e quando
 
-Sim, você está certa! No Flyway Desktop, quando você cria e aplica scripts de migração, esses scripts precisam ser comitados e enviados para o repositório, exatamente como faria com qualquer outro arquivo de código ou recurso no seu projeto.
-
-Aqui está uma explicação de como isso pode ser feito no contexto do Flyway Desktop:
-
 ---
 
 ### 2.1.6. Commit e Push dos Scripts de Migração
