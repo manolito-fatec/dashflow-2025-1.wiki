@@ -48,7 +48,8 @@
 
   * **Host**: `localhost`
   * **Port**: `5432` (ou a porta usada)
-  * **Database**: `dw_tasks`
+  * **Database**: `postgres`
+  * **Schemas**: `dw_dashflow,dashflow_appl`
   * **Username**: seu usuário do PostgreSQL
   * **Password**: sua senha do PostgreSQL
 * Clique em `Test Connection`
