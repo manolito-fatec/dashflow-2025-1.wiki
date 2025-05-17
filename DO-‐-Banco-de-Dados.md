@@ -241,34 +241,43 @@ Para dúvidas ou problemas, consulte a [documentação oficial do Flyway](https:
 
 ## 5. Versões do projeto
 
-### Sprint 1
+Claro! Aqui vai uma sugestão mais criativa e com um tom mais leve para a seção de versões da sua wiki, sem parecer cópia:
 
-- Versão v1.0.0 (30/03/2025)
-  - [Back-end](https://github.com/manolito-fatec/web-client-2025-1/archive/refs/tags/v2.0.0.tar.gz)
-  - [Front-end](https://github.com/manolito-fatec/dashflow-2025-1/archive/refs/tags/v2.0.0.zip)
-<!--  - [Banco de Dados]()  
-  - [Diagrama]() -->
+---
 
-### Sprint 2
+## 5. Histórico de Entregas
 
-- Versão v2.0.0 (27/04/2025)
-  - [Back-end](https://github.com/manolito-fatec/dashflow-2025-1/archive/refs/tags/v1.0.0.tar.gz)
-  - [Front-end](https://github.com/manolito-fatec/dashflow-2025-1/archive/refs/tags/v1.0.0.zip)
-<!--  
-  - [Banco de Dados]()  
-  - [Diagrama]() 
--->
+### 5.1. Primeira Parada: Sprint 1
 
-### Sprint 3
-<!--
-- Versão v3.0.0 ()
-  - [Back-end]()
-  - [Front-end]()
-  - [Banco de Dados]()  
-  - [Diagrama]()
+Versão: **v1.0.0**
+Primeira versão funcional do sistema, com foco nas visões do usuário "Operador".
 
-- Versão v3.1.0 ()
-  - [Back-end]()
-  - [Front-end]()
-  - [Banco de Dados]()  
-  - [Diagrama]() -->
+* [Back-end](https://github.com/manolito-fatec/web-client-2025-1/archive/refs/tags/v2.0.0.tar.gz)
+* [Front-end](https://github.com/manolito-fatec/dashflow-2025-1/archive/refs/tags/v2.0.0.zip)
+* [Banco de Dados]()
+* [Diagrama]()
+
+---
+
+### 5.2. Evolução em Progresso: Sprint 2
+
+Versão: **v2.0.0**
+Aqui refinamos o que foi construído, adicionamos novas funções e melhoramos a integração entre as partes do sistema.
+
+
+* [Back-end]()
+* [Front-end]()
+
+* [Banco de Dados]()
+* [Diagrama]()
+---
+
+### 5.3. A Caminho da Estabilidade: Sprint 3
+
+Versões planejadas:
+
+* **v3.0.0** – Entrega prevista com melhorias de performance e ajustes finos.
+* **v4.0.0** – Versão final com todos os recursos implementados e documentados.
+
+Links em breve!
+
