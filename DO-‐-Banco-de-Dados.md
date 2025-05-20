@@ -1,6 +1,6 @@
 # Documentação do Banco de Dados
 
-## 1. Visão Geral
+## Visão Geral
 
 **Nome do Banco de Dados**: `dw_tasks`
 **Objetivo**: Armazenar e gerenciar dados relacionados a tarefas, projetos, usuários, roles, status, epics, stories e tags, seguindo um modelo de data warehouse com suporte a SCD (Slowly Changing Dimensions) Tipo 2.
@@ -13,7 +13,7 @@
 
 ---
 
-## 2. Versionamento com Flyway
+## Versionamento com Flyway
 
 ### Por que usar Flyway?
 
@@ -25,13 +25,13 @@
 
 ---
 
-## 2.1. Como versionar usando o Flyway Desktop
+## Como versionar usando o Flyway Desktop
 
 > Requisitos: [Baixar Flyway Desktop - Community](https://www.red-gate.com/products/flyway/community/download/) e clonar o projeto atualizado do repositório GitHub: [web-server-2025-1](https://github.com/manolito-fatec/web-server-2025-1.git)
 
 ---
 
-### 2.1.1. Criar um novo projeto
+### Criar um novo projeto
 
 * Abra o Flyway Desktop
 * Clique em `New Project`
@@ -41,7 +41,7 @@
 
 ---
 
-### 2.1.2. Conectar ao banco de dados
+### Conectar ao banco de dados
 
 * No menu lateral, clique em `Database` > `New Connection`
 * Insira os dados da conexão:
@@ -57,7 +57,7 @@
 
 ---
 
-### 2.1.3. Criar uma nova versão de script
+### Criar uma nova versão de script
 
 * Clique no botão `+` no menu esquerdo e selecione `Versioned`
 * Preencha:
@@ -78,7 +78,7 @@ CREATE TABLE usuarios (
 
 ---
 
-### 2.1.4. Aplicar os scripts no banco de dados
+### Aplicar os scripts no banco de dados
 
 * No menu superior, clique em `Migrate`
 * O Flyway aplicará os scripts pendentes na ordem de versão
@@ -87,7 +87,7 @@ CREATE TABLE usuarios (
 
 ---
 
-### 2.1.5. Verificar histórico de versões
+### Verificar histórico de versões
 
 * A aba `History` mostra todos os scripts aplicados, com:
 
@@ -98,7 +98,7 @@ CREATE TABLE usuarios (
 
 ---
 
-### 2.1.6. Commit e Push dos Scripts de Migração
+### Commit e Push dos Scripts de Migração
 
 Embora o Flyway Desktop facilite o versionamento e a aplicação dos scripts no banco de dados, ele **não faz o commit diretamente no seu sistema de controle de versão (Git)**. Isso significa que, após você criar e aplicar os scripts de migração, você **precisa comitar esses arquivos manualmente** para o repositório Git.
 
@@ -121,7 +121,7 @@ git push origin main
 
 * **Explicação**: O `git add` adiciona os novos scripts de migração ao repositório. O `git commit` cria um commit com uma mensagem descritiva, e o `git push` envia as mudanças para o repositório remoto (por exemplo, GitHub, GitLab).
 
-#### 2.1.7. Dica para quem usa Flyway Desktop com Git
+#### Dica para quem usa Flyway Desktop com Git
 
 * **Integração manual**: Embora o Flyway Desktop facilite a execução de migrações, ele não integra diretamente com o Git. Então, depois de aplicar as migrações no banco, você deve **gerenciar o versionamento do código e dos scripts manualmente**.
 
@@ -129,11 +129,11 @@ git push origin main
 
 ---
 
-## 2.2. Como versionar usando o IntelliJ IDEA
+## Como versionar usando o IntelliJ IDEA
 
 > Requisito: Clonar o projeto atualizado do repositório GitHub: [web-server-2025-1](https://github.com/manolito-fatec/web-server-2025-1.git)
 
-#### 2.2.1. Criar o script de versão
+#### Criar o script de versão
 
 * No painel do projeto, navegue até `src/main/resources/db/migration`
 * Crie um novo arquivo com o padrão de nomenclatura: `V<versão>__<descrição>.sql`
@@ -147,7 +147,7 @@ CREATE TABLE tags (
 );
 ```
 
-#### 2.2.2. Executar o script com Flyway
+#### Executar o script com Flyway
 
 * No IntelliJ, abra o terminal (View > Tool Windows > Terminal)
 * Rode o comando:
@@ -164,14 +164,14 @@ Ou, se estiver usando Gradle:
 
 * O Flyway vai ler os scripts da pasta `db/migration` e aplicar os que ainda não foram executados no banco
 
-#### 2.2.3. Confirmar execução
+#### Confirmar execução
 
 * Verifique se a tabela `flyway_schema_history` foi atualizada no banco.
 * Cada script aplicado é registrado com data, checksum e status.
 
 ---
 
-### 2.2.4. Validar as alterações no banco
+### Validar as alterações no banco
 
 * Após rodar os scripts, valide as alterações no banco de dados. Você pode:
 
@@ -186,7 +186,7 @@ SELECT * FROM usuarios;
 
 ---
 
-#### 2.2.5. Testar a aplicação
+#### Testar a aplicação
 
 * Após confirmar que as alterações foram feitas no banco, teste a aplicação para garantir que:
 
@@ -195,7 +195,7 @@ SELECT * FROM usuarios;
 
 ---
 
-#### 2.2.6. Commit e Push das alterações
+#### Commit e Push das alterações
 
 * Após garantir que as alterações estão funcionando corretamente, é hora de comitar e enviar os scripts de migração e quaisquer outras alterações no código para o repositório:
 
@@ -209,7 +209,7 @@ git push origin main
 
 ---
 
-#### 2.2.7. Documentação das alterações (Opcional, mas recomendável)
+#### Documentação das alterações (Opcional, mas recomendável)
 
 * Caso a alteração tenha sido significativa ou complexa, é interessante documentar o que foi feito nos comentários do script de migração ou na documentação do projeto.
 
@@ -222,7 +222,7 @@ git push origin main
 
 ---
 
-## 3. Boas práticas com Flyway
+## Boas práticas com Flyway
 
 * Use nomes de scripts claros e padronizados: `V1__nome_descritivo.sql`
 * Nunca edite scripts já aplicados — crie um novo com nova versão
@@ -232,7 +232,7 @@ git push origin main
 
 ---
 
-## 4. Observações finais
+## Observações finais
 
 O versionamento com Flyway garante que todas as alterações no banco de dados sejam rastreáveis, reversíveis (em casos controlados) e consistentes entre ambientes. Combinado ao PostgreSQL, essa prática traz segurança e organização ao ciclo de vida do banco de dados `dw_tasks`.
 
@@ -240,45 +240,27 @@ Para dúvidas ou problemas, consulte a [documentação oficial do Flyway](https:
 
 ---
 
-## 5. Versões do projeto
-
-Claro! Aqui vai uma sugestão mais criativa e com um tom mais leve para a seção de versões da sua wiki, sem parecer cópia:
+# Versões do projeto
 
 ---
 
-## 5. Histórico de Entregas
+## Histórico de Entregas
 
-### 5.1. Primeira Parada: Sprint 1
+### Sprint 1
 
-Versão: **v1.0.0**
-Primeira versão funcional do sistema, com foco nas visões do usuário "Operador".
-
-* [Back-end](https://github.com/manolito-fatec/web-client-2025-1/archive/refs/tags/v2.0.0.tar.gz)
-* [Front-end](https://github.com/manolito-fatec/dashflow-2025-1/archive/refs/tags/v2.0.0.zip)
-* [Banco de Dados]()
-* [Diagrama]()
+* **V1.0.0** [🔗]() - Primeira versão funcional do sistema, com foco nas visões do usuário "Operador".
 
 ---
 
-### 5.2. Evolução em Progresso: Sprint 2
+### Sprint 2
 
-Versão: **v2.0.0**
-Aqui refinamos o que foi construído, adicionamos novas funções e melhoramos a integração entre as partes do sistema.
-
-
-* [Back-end]()
-* [Front-end]()
-
-* [Banco de Dados]()
-* [Diagrama]()
+* **V2.0.0** [🔗]() - Aqui refinamos o que foi construído, adicionamos novas funções e melhoramos a integração entre as partes do sistema.
 ---
 
-### 5.3. A Caminho da Estabilidade: Sprint 3
+### Sprint 3
 
-Versões planejadas:
-
-* **v3.0.0** – Entrega prevista com melhorias de performance e ajustes finos.
-* **v4.0.0** – Versão final com todos os recursos implementados e documentados.
+* **V3.0.0** [🔗]() – 
+* **V4.0.0** [🔗]() – 
 
 Links em breve!
 
