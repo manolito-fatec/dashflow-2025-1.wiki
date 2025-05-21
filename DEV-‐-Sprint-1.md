@@ -2,8 +2,8 @@
 
 **Período da Sprint:**
 
-  * **Início:** [Data de Início da Sprint - 10/03/2025]
-  * **Fim:** [Data de Fim da Sprint - 30/03/2025]
+  * **Início:** 10/03/2025
+  * **Fim:** 30/03/2025
 
 **Visão Geral:**
 Esta sprint teve como foco a entrega do módulo dos Operadores.
