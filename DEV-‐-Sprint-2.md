@@ -2,8 +2,8 @@
 
 **Período da Sprint:**
 
-  * **Início:** [Data de Início da Sprint - 07/04/2025]
-  * **Fim:** [Data de Fim da Sprint - 27/04/2025]
+  * **Início:** 07/04/2025
+  * **Fim:** 27/04/2025
 
 **Visão Geral:**
 Esta sprint teve como foco a entrega do módulo dos Gestores.
