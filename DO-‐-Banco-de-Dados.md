@@ -248,28 +248,55 @@ Para dúvidas ou problemas, consulte a [documentação oficial do Flyway](https:
 
 ### Sprint 1
 
-* **V1.0.0** [🔗](https://github.com/manolito-fatec/dashflow-2025-1/tree/42b988156ad264cbb2156ab5c6d17bdeac5f5d03/docs/DO%20-%20Bando%20de%20Dados/Vers%C3%A3o%201.0.0) - Primeira versão funcional do sistema.
+#### **V1.0.0** [🔗](https://github.com/manolito-fatec/dashflow-2025-1/tree/42b988156ad264cbb2156ab5c6d17bdeac5f5d03/docs/DO%20-%20Bando%20de%20Dados/Vers%C3%A3o%201.0.0) - Primeira versão funcional do sistema, com modelagem dimensional inicial baseada em tarefas.
 
-Versionamento manual.
+Criação das tabelas, separadas em 3 conjuntos de dados: `dataflow_appl`, `dw_tasks` e `public`.
+
+* Tabelas principais criadas: `fact_tasks`, `projects`, `users`, `tools`, `stories`, `epics`, `status`, `roles`, `user_role`, `dates`, `tags`, `task_tag`.
+* Relacionamentos funcionais definidos.
+
+Versionamento feito por substituição de arquivo.
 
 ---
 
 ### Sprint 2
 
-* **V2.0.0** [🔗](https://github.com/manolito-fatec/dashflow-2025-1/tree/42b988156ad264cbb2156ab5c6d17bdeac5f5d03/docs/DO%20-%20Bando%20de%20Dados/Vers%C3%A3o%202.0.0) - 
+#### **V2.0.0** [🔗](https://github.com/manolito-fatec/dashflow-2025-1/tree/42b988156ad264cbb2156ab5c6d17bdeac5f5d03/docs/DO%20-%20Bando%20de%20Dados/Vers%C3%A3o%202.0.0) - Expansão da modelagem para representar detalhes das issues
 
-Versionamento manual.
+**Alterações feitas:**
+
+* **Nova fato adicionada**: `fact_issues` (nova granularidade focada em "issues").
+* **Novas dimensões adicionadas**:
+
+  * `issue_priority`
+  * `issue_severity`
+  * `issue_status`
+  * `issue_type`
+* `tags` agora também se relaciona com `fact_issues`.
+* `projects`, `users`, `tools`, `status`, `stories`, `epics`, `roles`, `user_role`, `dates`, `tags`, `task_tag`, `fact_tasks` permanecem com mesma estrutura da V1.
+* Expansão do modelo para representar mais atributos típicos de ferramentas de gestão de tarefas (prioridade, severidade, tipo etc).
+
+Versionamento feito por substituição de arquivo.
 
 ---
 
 ### Sprint 3
 
-* **V3.0.0** [🔗](https://github.com/manolito-fatec/dashflow-2025-1/tree/42b988156ad264cbb2156ab5c6d17bdeac5f5d03/docs/DO%20-%20Bando%20de%20Dados/Vers%C3%A3o%203.0.0) – 
+#### **V3.0.0** [🔗](https://github.com/manolito-fatec/dashflow-2025-1/tree/main/docs/DO%20-%20Bando%20de%20Dados/Vers%C3%A3o%203.0) - Nova modelagem para representar controle de acesso, permissões e rastreamento de ações.
 
-Versionamento manual.
+**Alterações feitas:**
+* Novo escopo focado em **gestão de acessos e segurança**.
+* Banco `dataflow_appl` recebeu **nova modelagem** separada, mais enxuta e focada em autenticação e permissões:
+
+  * Tabelas novas: `permissions`, `role_permissions`, `user_roles`, `audit_log`, `accounts`.
+  * Tabelas reutilizadas com estrutura reduzida: `users`, `tools`, `roles`.
+* Remoção de campos relacionados a controle histórico e descrição das tabelas herdadas.
+* Registro de ações de usuários com a nova tabela `audit_log`.
+
+Versionamento feito usando o padrão de versões do Flyway.
 
 * **V3.1.0** 🔗 - em andamento
 Versionamento ultilizando Flyway.
-
 Links em breve!
 
+---
