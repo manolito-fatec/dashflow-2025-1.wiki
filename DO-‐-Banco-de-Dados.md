@@ -250,17 +250,26 @@ Para dúvidas ou problemas, consulte a [documentação oficial do Flyway](https:
 
 * **V1.0.0** [🔗](https://github.com/manolito-fatec/dashflow-2025-1/tree/42b988156ad264cbb2156ab5c6d17bdeac5f5d03/docs/DO%20-%20Bando%20de%20Dados/Vers%C3%A3o%201.0.0) - Primeira versão funcional do sistema.
 
+Versionamento manual.
+
 ---
 
 ### Sprint 2
 
 * **V2.0.0** [🔗](https://github.com/manolito-fatec/dashflow-2025-1/tree/42b988156ad264cbb2156ab5c6d17bdeac5f5d03/docs/DO%20-%20Bando%20de%20Dados/Vers%C3%A3o%202.0.0) - 
+
+Versionamento manual.
+
 ---
 
 ### Sprint 3
 
 * **V3.0.0** [🔗](https://github.com/manolito-fatec/dashflow-2025-1/tree/42b988156ad264cbb2156ab5c6d17bdeac5f5d03/docs/DO%20-%20Bando%20de%20Dados/Vers%C3%A3o%203.0.0) – 
-* **V4.0.0** 🔗 - em andamento
+
+Versionamento manual.
+
+* **V3.1.0** 🔗 - em andamento
+Versionamento ultilizando Flyway.
 
 Links em breve!
 
