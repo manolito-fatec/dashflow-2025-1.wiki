@@ -244,7 +244,7 @@ Para dúvidas ou problemas, consulte a [documentação oficial do Flyway](https:
 
 ---
 
-## Histórico de Entregas
+## Histórico de Entregas e Alterações Realizadas
 
 ### Sprint 1
 
