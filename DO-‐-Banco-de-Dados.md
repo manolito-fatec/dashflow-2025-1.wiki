@@ -248,7 +248,7 @@ Para dúvidas ou problemas, consulte a [documentação oficial do Flyway](https:
 
 ### Sprint 1
 
-#### **V1.0.0** [🔗](https://github.com/manolito-fatec/dashflow-2025-1/tree/42b988156ad264cbb2156ab5c6d17bdeac5f5d03/docs/DO%20-%20Bando%20de%20Dados/Vers%C3%A3o%201.0.0) - Primeira versão funcional do sistema, com modelagem dimensional inicial baseada em tarefas.
+#### **V1.0.0** [🔗](https://github.com/manolito-fatec/dashflow-2025-1/tree/main/docs/DO%20-%20Bando%20de%20Dados/Vers%C3%A3o%201.0) - Primeira versão funcional do sistema, com modelagem dimensional inicial baseada em tarefas.
 
 Criação das tabelas, separadas em 3 conjuntos de dados: `dataflow_appl`, `dw_tasks` e `public`.
 
@@ -261,7 +261,7 @@ Versionamento feito por substituição de arquivo.
 
 ### Sprint 2
 
-#### **V2.0.0** [🔗](https://github.com/manolito-fatec/dashflow-2025-1/tree/42b988156ad264cbb2156ab5c6d17bdeac5f5d03/docs/DO%20-%20Bando%20de%20Dados/Vers%C3%A3o%202.0.0) - Expansão da modelagem para representar detalhes das issues.
+#### **V2.0.0** [🔗](https://github.com/manolito-fatec/dashflow-2025-1/tree/main/docs/DO%20-%20Bando%20de%20Dados/Vers%C3%A3o%202.0) - Expansão da modelagem para representar detalhes das issues.
 
 **Alterações feitas:**
 
