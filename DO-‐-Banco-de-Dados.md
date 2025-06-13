@@ -248,7 +248,7 @@ Para dúvidas ou problemas, consulte a [documentação oficial do Flyway](https:
 
 ### Sprint 1
 
-#### **V1.0.0** [🔗](https://github.com/manolito-fatec/dashflow-2025-1/tree/main/docs/DO%20-%20Bando%20de%20Dados/Vers%C3%A3o%201.0) - Primeira versão funcional do sistema, com modelagem dimensional inicial baseada em tarefas.
+#### **V1.0** [🔗](https://github.com/manolito-fatec/dashflow-2025-1/tree/main/docs/DO%20-%20Bando%20de%20Dados/Vers%C3%A3o%201.0) - Primeira versão funcional do sistema, com modelagem dimensional inicial baseada em tarefas.
 
 Criação das tabelas, separadas em 3 conjuntos de dados: `dataflow_appl`, `dw_tasks` e `public`.
 
@@ -261,7 +261,7 @@ Versionamento feito por substituição de arquivo.
 
 ### Sprint 2
 
-#### **V2.0.0** [🔗](https://github.com/manolito-fatec/dashflow-2025-1/tree/main/docs/DO%20-%20Bando%20de%20Dados/Vers%C3%A3o%202.0) - Expansão da modelagem para representar detalhes das issues.
+#### **V2.0** [🔗](https://github.com/manolito-fatec/dashflow-2025-1/tree/main/docs/DO%20-%20Bando%20de%20Dados/Vers%C3%A3o%202.0) - Expansão da modelagem para representar detalhes das issues.
 
 **Alterações feitas:**
 
@@ -282,7 +282,7 @@ Versionamento feito por substituição de arquivo.
 
 ### Sprint 3
 
-#### **V3.0.0** [🔗](https://github.com/manolito-fatec/dashflow-2025-1/tree/main/docs/DO%20-%20Bando%20de%20Dados/Vers%C3%A3o%203.0) - Nova modelagem para representar controle de acesso, permissões e rastreamento de ações.
+#### **V3.0** [🔗](https://github.com/manolito-fatec/dashflow-2025-1/tree/main/docs/DO%20-%20Bando%20de%20Dados/Vers%C3%A3o%203.0) - Nova modelagem para representar controle de acesso, permissões e rastreamento de ações.
 
 **Alterações feitas:**
 * Novo escopo focado em **gestão de acessos e segurança**.
@@ -295,8 +295,14 @@ Versionamento feito por substituição de arquivo.
 
 Versionamento feito usando o padrão de versões do Flyway.
 
-* **V3.1.0** 🔗 - em andamento
-Versionamento ultilizando Flyway.
-Link em breve!
+#### **V3.1** [🔗](https://github.com/manolito-fatec/dashflow-2025-1/tree/main/docs/DO%20-%20Bando%20de%20Dados/Vers%C3%A3o%203.1) - Consolidação final da modelagem de dados para controle de acesso e auditoria
 
----
+**Alterações feitas:**
+
+* Adição da tabela `accounts`, conectando usuários, ferramentas, projetos e papéis de forma mais contextualizada.
+* Inclusão da tabela `audit_log`, responsável por registrar logs de requisições feitas por usuários na aplicação.
+* Introdução de controle de permissões granulares com novas tabelas: `permissions` e `role_permissions`.
+* Refatoração das tabelas `users`, `roles` e `tools`:
+* Separação das responsabilidades entre operação da aplicação (autenticação/autorização) e análise de dados.
+
+Versionamento feito com Flyway.
